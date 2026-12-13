@@ -14,7 +14,7 @@ This project investigates how economic growth and population size are distribute
 * **Numeric Coercion & Missing Values:** Converted non-numeric entries to numeric (`NaN`), observed higher missingness in recent years (roughly **18.29%** in `2024` and **40.50%** in `2025`), and filled remaining missing entries with `0` prior to plotting.
 * **Multi-Year Reshaping:** Filtered `Population, total` for **China**, **India**, and the **United States** (`2016`–`2025`) and reshaped (`melt`) the data into long format (`Year`, `Population`).
 
-> **Note:** Replacing `NaN` with `0` can pull averages or distributions toward zero where data is missing or not yet reported. Filtering out missing/zero values before plotting or ranking is worth considering when refining the analysis.
+
 
 ## Key Findings & Visualizations
 
@@ -22,7 +22,7 @@ This project investigates how economic growth and population size are distribute
 * **Distribution:** Most countries cluster around moderate growth (**~0.5% to 2.5%**, peaking near **1%–1.5%**), with positive skewness and a high-growth outlier near **7.5%**.
 * **Country Comparison:** **India** leads among the compared countries (**7.6%**), with solid growth across major Asian economies such as **India**, **Indonesia**, and **China**, while several developed economies (**UK**, **Italy**, **Germany**, **Japan**, **Korea**) show slower growth (with **Germany** near **0.25%**).
 
-*(Optional: Add your chart image, e.g., `![2025 GDP Growth Distribution](images/gdp_growth_2025.png)`)*
+
 
 ### 2. Population Distribution & Top Countries (2016–2025)
 * **Distribution:** Country populations are heavily concentrated **below 200 million**, producing strong positive skewness due to extreme outliers above **1 billion** (**India** and **China**).
@@ -35,10 +35,4 @@ This project investigates how economic growth and population size are distribute
 
 
 
-## Project Structure
 
-```text
-├── World_Indicator.csv
-├── Task_01.ipynb          # Main analysis and visualization notebook
-├── images/                # Exported charts (optional)
-└── README.md
